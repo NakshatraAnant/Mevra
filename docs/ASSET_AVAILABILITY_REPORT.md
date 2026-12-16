@@ -15,6 +15,11 @@ These visuals are illustrative. They are not evidence of actual packaging, grade
 
 To replace one: save a file with the same name in the same folder, or upload it under Admin → Catalogue. Live registry: /admin/assets.
 
+## December 2026 batch
+- MEVRA_GENERATED_ASSETS_CURRENT_SESSION.zip: 35 individual images, 14 contact sheets and previews, 2 reference boards (byte-identical to two of the contact sheets). Only individual images were considered.
+- 31 placed in product galleries (4 of them provisional: Nonpareil almonds, variety unverified), 3 kept as alternates, 1 rejected for baked-in text and claim badges. Mapping and reasons: docs/generated-photo-mapping.json. Per-PR status: docs/asset-registry.csv. Full report: docs/GENERATED_ASSETS_REPORT.md.
+- Originals: source-assets/generated-2026-12. Replaced renders: source-assets/replaced-renders.
+
 ## 2.0 additions
 - Second archive (DRY_FRUITS_COMPLETE_WEBSITE_VISUAL_ASSETS.zip): 188 WebP files, each stamped as a placeholder, so none is used. Its SVG patterns and shot briefs were usable. Contents are in source-assets/extracted-2; the original is unchanged.
 - public/assets/mevra/catalogue: 254 original illustrative renders for the wider catalogue.
@@ -49,39 +54,39 @@ To replace one: save a file with the same name in the same folder, or upload it 
 | CAT-024 | seeds-makhana-mixes-category-thumb.webp | Shop / Seeds, Makhana & Mixes | 1:1 | 1200×1200 | 113 KB | Temporary placeholder (local 3D render); awaiting actual photography |
 | CAT-025 | bundles-category-hero.webp | Shop / Bundles | 16:9 | 1600×900 | 97 KB | Temporary placeholder (local 3D render); awaiting actual photography |
 | CAT-026 | bundles-category-thumb.webp | Shop / Bundles | 1:1 | 1200×1200 | 75 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-027 | almonds-independence-23-25-500g-main.webp | Product / California Almonds Independence 23/25 500g | 1:1 | 1200×1200 | 83 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-028 | almonds-independence-23-25-500g-detail.webp | Product / California Almonds Independence 23/25 500g | 4:5 | 1120×1400 | 302 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-029 | almonds-independence-23-25-500g-lifestyle.webp | Product / California Almonds Independence 23/25 500g | 4:5 | 1120×1400 | 104 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-030 | almonds-independence-23-25-500g-ingredient-flatlay.webp | Product / California Almonds Independence 23/25 500g | 1:1 | 1200×1200 | 139 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-031 | almonds-independence-23-25-500g-scale-quantity.webp | Product / California Almonds Independence 23/25 500g | 4:5 | 1120×1400 | 62 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-032 | almonds-independence-23-25-500g-editorial.webp | Product / California Almonds Independence 23/25 500g | 3:2 | 1536×1024 | 131 KB | Temporary placeholder (local 3D render); awaiting actual photography |
+| SKU-027 | almonds-independence-23-25-500g-main.webp | Product / California Almonds Independence 23/25 500g | 1:1 | 1200×1200 | 82 KB | AI photograph, Dec 2026 batch (PR-042); awaiting founder approval |
+| SKU-028 | almonds-independence-23-25-500g-detail.webp | Product / California Almonds Independence 23/25 500g | 1:1 | 1200×1200 | 306 KB | AI photograph, Dec 2026 batch (PR-043); awaiting founder approval |
+| SKU-029 | almonds-independence-23-25-500g-lifestyle.webp | Product / California Almonds Independence 23/25 500g | 1:1 | 1200×1200 | 193 KB | AI photograph, Dec 2026 batch (PR-044); awaiting founder approval |
+| SKU-030 | almonds-independence-23-25-500g-ingredient-flatlay.webp | Product / California Almonds Independence 23/25 500g | 1:1 | 1200×1200 | 395 KB | AI photograph, Dec 2026 batch (PR-045); awaiting founder approval |
+| SKU-031 | almonds-independence-23-25-500g-scale-quantity.webp | Product / California Almonds Independence 23/25 500g | 1:1 | 1200×1200 | 247 KB | AI photograph, Dec 2026 batch (PR-046); awaiting founder approval |
+| SKU-032 | almonds-independence-23-25-500g-editorial.webp | Product / California Almonds Independence 23/25 500g | 1:1 | 1200×1200 | 193 KB | AI photograph, Dec 2026 batch (PR-047); awaiting founder approval |
 | SKU-033 | almonds-nonpareil-250g-main.webp | Product / California Almonds Nonpareil 250g | 1:1 | 1200×1200 | 69 KB | Temporary placeholder (local 3D render); awaiting actual photography |
 | SKU-034 | almonds-nonpareil-250g-detail.webp | Product / California Almonds Nonpareil 250g | 4:5 | 1120×1400 | 177 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-035 | almonds-nonpareil-250g-lifestyle.webp | Product / California Almonds Nonpareil 250g | 4:5 | 1120×1400 | 77 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-036 | almonds-nonpareil-250g-ingredient-flatlay.webp | Product / California Almonds Nonpareil 250g | 1:1 | 1200×1200 | 101 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-037 | almonds-nonpareil-250g-scale-quantity.webp | Product / California Almonds Nonpareil 250g | 4:5 | 1120×1400 | 48 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-038 | almonds-nonpareil-250g-editorial.webp | Product / California Almonds Nonpareil 250g | 3:2 | 1536×1024 | 122 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-039 | cashew-w320-500g-main.webp | Product / Cashew W320 500g | 1:1 | 1200×1200 | 58 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-040 | cashew-w320-500g-detail.webp | Product / Cashew W320 500g | 4:5 | 1120×1400 | 67 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-041 | cashew-w320-500g-lifestyle.webp | Product / Cashew W320 500g | 4:5 | 1120×1400 | 52 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-042 | cashew-w320-500g-ingredient-flatlay.webp | Product / Cashew W320 500g | 1:1 | 1200×1200 | 68 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-043 | cashew-w320-500g-scale-quantity.webp | Product / Cashew W320 500g | 4:5 | 1120×1400 | 40 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-044 | cashew-w320-500g-editorial.webp | Product / Cashew W320 500g | 3:2 | 1536×1024 | 115 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-045 | soft-kimia-dates-500g-main.webp | Product / Soft Kimia Dates 500g | 1:1 | 1200×1200 | 72 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-046 | soft-kimia-dates-500g-detail.webp | Product / Soft Kimia Dates 500g | 4:5 | 1120×1400 | 199 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-047 | soft-kimia-dates-500g-lifestyle.webp | Product / Soft Kimia Dates 500g | 4:5 | 1120×1400 | 99 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-048 | soft-kimia-dates-500g-ingredient-flatlay.webp | Product / Soft Kimia Dates 500g | 1:1 | 1200×1200 | 113 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-049 | soft-kimia-dates-500g-scale-quantity.webp | Product / Soft Kimia Dates 500g | 4:5 | 1120×1400 | 56 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-050 | soft-kimia-dates-500g-editorial.webp | Product / Soft Kimia Dates 500g | 3:2 | 1536×1024 | 125 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-051 | afghan-green-raisins-250g-main.webp | Product / Afghan Green Raisins 250g | 1:1 | 1200×1200 | 86 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-052 | afghan-green-raisins-250g-detail.webp | Product / Afghan Green Raisins 250g | 4:5 | 1120×1400 | 339 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-053 | afghan-green-raisins-250g-lifestyle.webp | Product / Afghan Green Raisins 250g | 4:5 | 1120×1400 | 106 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-054 | afghan-green-raisins-250g-ingredient-flatlay.webp | Product / Afghan Green Raisins 250g | 1:1 | 1200×1200 | 116 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-055 | afghan-green-raisins-250g-scale-quantity.webp | Product / Afghan Green Raisins 250g | 4:5 | 1120×1400 | 67 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-056 | afghan-green-raisins-250g-editorial.webp | Product / Afghan Green Raisins 250g | 3:2 | 1536×1024 | 129 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-057 | makhana-4-sut-100g-main.webp | Product / Makhana 4-Sut 100g | 1:1 | 1200×1200 | 66 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-058 | makhana-4-sut-100g-detail.webp | Product / Makhana 4-Sut 100g | 4:5 | 1120×1400 | 74 KB | Temporary placeholder (local 3D render); awaiting actual photography |
-| SKU-059 | makhana-4-sut-100g-lifestyle.webp | Product / Makhana 4-Sut 100g | 4:5 | 1120×1400 | 55 KB | Temporary placeholder (local 3D render); awaiting actual photography |
+| SKU-035 | almonds-nonpareil-250g-lifestyle.webp | Product / California Almonds Nonpareil 250g | 1:1 | 1200×1200 | 166 KB | AI photograph, Dec 2026 batch (PR-050); provisional mapping, variety unverified |
+| SKU-036 | almonds-nonpareil-250g-ingredient-flatlay.webp | Product / California Almonds Nonpareil 250g | 1:1 | 1200×1200 | 291 KB | AI photograph, Dec 2026 batch (PR-051); provisional mapping, variety unverified |
+| SKU-037 | almonds-nonpareil-250g-scale-quantity.webp | Product / California Almonds Nonpareil 250g | 1:1 | 1200×1200 | 212 KB | AI photograph, Dec 2026 batch (PR-052); provisional mapping, variety unverified |
+| SKU-038 | almonds-nonpareil-250g-editorial.webp | Product / California Almonds Nonpareil 250g | 1:1 | 1200×1200 | 179 KB | AI photograph, Dec 2026 batch (PR-053); provisional mapping, variety unverified |
+| SKU-039 | cashew-w320-500g-main.webp | Product / Cashew W320 500g | 1:1 | 1200×1200 | 51 KB | AI photograph, Dec 2026 batch (PR-054); awaiting founder approval |
+| SKU-040 | cashew-w320-500g-detail.webp | Product / Cashew W320 500g | 1:1 | 1200×1200 | 158 KB | AI photograph, Dec 2026 batch (PR-055); awaiting founder approval |
+| SKU-041 | cashew-w320-500g-lifestyle.webp | Product / Cashew W320 500g | 1:1 | 1200×1200 | 171 KB | AI photograph, Dec 2026 batch (PR-056); awaiting founder approval |
+| SKU-042 | cashew-w320-500g-ingredient-flatlay.webp | Product / Cashew W320 500g | 1:1 | 1200×1200 | 243 KB | AI photograph, Dec 2026 batch (PR-057); awaiting founder approval |
+| SKU-043 | cashew-w320-500g-scale-quantity.webp | Product / Cashew W320 500g | 1:1 | 1200×1200 | 224 KB | AI photograph, Dec 2026 batch (PR-058); awaiting founder approval |
+| SKU-044 | cashew-w320-500g-editorial.webp | Product / Cashew W320 500g | 1:1 | 1200×1200 | 142 KB | AI photograph, Dec 2026 batch (PR-059); awaiting founder approval |
+| SKU-045 | soft-kimia-dates-500g-main.webp | Product / Soft Kimia Dates 500g | 1:1 | 1200×1200 | 76 KB | AI photograph, Dec 2026 batch (PR-060); awaiting founder approval |
+| SKU-046 | soft-kimia-dates-500g-detail.webp | Product / Soft Kimia Dates 500g | 1:1 | 1200×1200 | 245 KB | AI photograph, Dec 2026 batch (PR-061); awaiting founder approval |
+| SKU-047 | soft-kimia-dates-500g-lifestyle.webp | Product / Soft Kimia Dates 500g | 1:1 | 1200×1200 | 177 KB | AI photograph, Dec 2026 batch (PR-062); awaiting founder approval |
+| SKU-048 | soft-kimia-dates-500g-ingredient-flatlay.webp | Product / Soft Kimia Dates 500g | 1:1 | 1200×1200 | 301 KB | AI photograph, Dec 2026 batch (PR-063); awaiting founder approval |
+| SKU-049 | soft-kimia-dates-500g-scale-quantity.webp | Product / Soft Kimia Dates 500g | 1:1 | 1200×1200 | 213 KB | AI photograph, Dec 2026 batch (PR-064); awaiting founder approval |
+| SKU-050 | soft-kimia-dates-500g-editorial.webp | Product / Soft Kimia Dates 500g | 1:1 | 1200×1200 | 176 KB | AI photograph, Dec 2026 batch (PR-065); awaiting founder approval |
+| SKU-051 | afghan-green-raisins-250g-main.webp | Product / Afghan Green Raisins 250g | 1:1 | 1200×1200 | 81 KB | AI photograph, Dec 2026 batch (PR-066); awaiting founder approval |
+| SKU-052 | afghan-green-raisins-250g-detail.webp | Product / Afghan Green Raisins 250g | 1:1 | 1200×1200 | 324 KB | AI photograph, Dec 2026 batch (PR-067); awaiting founder approval |
+| SKU-053 | afghan-green-raisins-250g-lifestyle.webp | Product / Afghan Green Raisins 250g | 1:1 | 1200×1200 | 185 KB | AI photograph, Dec 2026 batch (PR-068); awaiting founder approval |
+| SKU-054 | afghan-green-raisins-250g-ingredient-flatlay.webp | Product / Afghan Green Raisins 250g | 1:1 | 1200×1200 | 317 KB | AI photograph, Dec 2026 batch (PR-069); awaiting founder approval |
+| SKU-055 | afghan-green-raisins-250g-scale-quantity.webp | Product / Afghan Green Raisins 250g | 1:1 | 1200×1200 | 221 KB | AI photograph, Dec 2026 batch (PR-070); awaiting founder approval |
+| SKU-056 | afghan-green-raisins-250g-editorial.webp | Product / Afghan Green Raisins 250g | 1:1 | 1200×1200 | 155 KB | AI photograph, Dec 2026 batch (PR-071); awaiting founder approval |
+| SKU-057 | makhana-4-sut-100g-main.webp | Product / Makhana 4-Sut 100g | 1:1 | 1200×1200 | 71 KB | AI photograph, Dec 2026 batch (PR-072); awaiting founder approval |
+| SKU-058 | makhana-4-sut-100g-detail.webp | Product / Makhana 4-Sut 100g | 1:1 | 1200×1200 | 211 KB | AI photograph, Dec 2026 batch (PR-073); awaiting founder approval |
+| SKU-059 | makhana-4-sut-100g-lifestyle.webp | Product / Makhana 4-Sut 100g | 1:1 | 1200×1200 | 156 KB | AI photograph, Dec 2026 batch (PR-074); awaiting founder approval |
 | SKU-060 | makhana-4-sut-100g-ingredient-flatlay.webp | Product / Makhana 4-Sut 100g | 1:1 | 1200×1200 | 77 KB | Temporary placeholder (local 3D render); awaiting actual photography |
 | SKU-061 | makhana-4-sut-100g-scale-quantity.webp | Product / Makhana 4-Sut 100g | 4:5 | 1120×1400 | 44 KB | Temporary placeholder (local 3D render); awaiting actual photography |
 | SKU-062 | makhana-4-sut-100g-editorial.webp | Product / Makhana 4-Sut 100g | 3:2 | 1536×1024 | 119 KB | Temporary placeholder (local 3D render); awaiting actual photography |

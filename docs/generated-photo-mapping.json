@@ -1,0 +1,367 @@
+{
+  "batch": "MEVRA_GENERATED_ASSETS_CURRENT_SESSION (Dec 2026)",
+  "method": "The ZIP filenames carry no PR IDs. Each image was matched to the canonical prompt (source-assets/extracted-2/.../image_generation_prompts.json) by product (from the image subject) and shot type (from the composition each prompt prescribes: 01 main = heap in front of a windowed pouch, 02 detail = edge-to-edge macro, 03 lifestyle = brass-rimmed bowl on oak with chai and a reaching hand, 04 flatlay = overhead loose spread with brass scoop, 05 scale = open palm beside a bowl, 06 editorial = spill from a tipped brass measure onto sandstone). Almond variety (Independence vs Nonpareil) cannot be told from the files; the Nonpareil rows are provisional and need a human check.",
+  "slots": [
+    {
+      "n": 3,
+      "file": "a_clean_product_photography_scene_a_beige_ivory_m.png",
+      "pr": "PR-042",
+      "manifest": "SKU-027",
+      "target": "products/almonds-independence-23-25-500g-main.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 18,
+      "file": "a_crisp_high_resolution_macro_food_still_life_a.png",
+      "pr": "PR-043",
+      "manifest": "SKU-028",
+      "target": "products/almonds-independence-23-25-500g-detail.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 29,
+      "file": "a_warm_natural_light_still_life_close_up_scene_a.png",
+      "pr": "PR-044",
+      "manifest": "SKU-029",
+      "target": "products/almonds-independence-23-25-500g-lifestyle.webp",
+      "verify": "matched; variety not verifiable"
+    },
+    {
+      "n": 12,
+      "file": "a_crisp_detailed_top_down_overhead_flatlay_on_a_w.png",
+      "pr": "PR-045",
+      "manifest": "SKU-030",
+      "target": "products/almonds-independence-23-25-500g-ingredient-flatlay.webp",
+      "verify": "matched; variety not verifiable"
+    },
+    {
+      "n": 16,
+      "file": "a_crisp_high_detail_warm_natural_light_close_up.png",
+      "pr": "PR-046",
+      "manifest": "SKU-031",
+      "target": "products/almonds-independence-23-25-500g-scale-quantity.webp",
+      "verify": "matched; variety not verifiable"
+    },
+    {
+      "n": 23,
+      "file": "a_high_quality_photorealistic_close_up_still_lif.png",
+      "pr": "PR-047",
+      "manifest": "SKU-032",
+      "target": "products/almonds-independence-23-25-500g-editorial.webp",
+      "verify": "matched; variety not verifiable"
+    },
+    {
+      "n": 31,
+      "file": "a_warm_photorealistic_still_life_close_up_scene.png",
+      "pr": "PR-050",
+      "manifest": "SKU-035",
+      "target": "products/almonds-nonpareil-250g-lifestyle.webp",
+      "verify": "provisional: second almond candidate, variety unverified"
+    },
+    {
+      "n": 20,
+      "file": "a_crisp_high_resolution_top_down_flat_lay_food.png",
+      "pr": "PR-051",
+      "manifest": "SKU-036",
+      "target": "products/almonds-nonpareil-250g-ingredient-flatlay.webp",
+      "verify": "provisional: second almond candidate, variety unverified"
+    },
+    {
+      "n": 24,
+      "file": "a_high_resolution_well_lit_close_up_still_life_fo.png",
+      "pr": "PR-052",
+      "manifest": "SKU-037",
+      "target": "products/almonds-nonpareil-250g-scale-quantity.webp",
+      "verify": "provisional: second almond candidate, variety unverified"
+    },
+    {
+      "n": 9,
+      "file": "a_close_up_still_life_scene_on_a_warm_pinkish_beig.png",
+      "pr": "PR-053",
+      "manifest": "SKU-038",
+      "target": "products/almonds-nonpareil-250g-editorial.webp",
+      "verify": "provisional: second almond candidate, variety unverified"
+    },
+    {
+      "n": 5,
+      "file": "a_clean_studio_product_photo_a_matte_cream_beige.png",
+      "pr": "PR-054",
+      "manifest": "SKU-039",
+      "target": "products/cashew-w320-500g-main.webp",
+      "verify": "matched; grade W320 not verifiable from an image"
+    },
+    {
+      "n": 17,
+      "file": "a_crisp_high_resolution_close_up_macro_food_stil.png",
+      "pr": "PR-055",
+      "manifest": "SKU-040",
+      "target": "products/cashew-w320-500g-detail.webp",
+      "verify": "matched; grade not verifiable"
+    },
+    {
+      "n": 34,
+      "file": "a_warm_well_lit_close_up_food_still_life_scene_on.png",
+      "pr": "PR-056",
+      "manifest": "SKU-041",
+      "target": "products/cashew-w320-500g-lifestyle.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 27,
+      "file": "a_top_down_overhead_close_up_food_still_life_on_a.png",
+      "pr": "PR-057",
+      "manifest": "SKU-042",
+      "target": "products/cashew-w320-500g-ingredient-flatlay.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 10,
+      "file": "a_close_warm_natural_light_still_life_food_scene.png",
+      "pr": "PR-058",
+      "manifest": "SKU-043",
+      "target": "products/cashew-w320-500g-scale-quantity.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 8,
+      "file": "a_close_up_high_resolution_still_life_food_photo.png",
+      "pr": "PR-059",
+      "manifest": "SKU-044",
+      "target": "products/cashew-w320-500g-editorial.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 6,
+      "file": "a_clean_studio_product_photo_on_a_pale_cream_ivory.png",
+      "pr": "PR-060",
+      "manifest": "SKU-045",
+      "target": "products/soft-kimia-dates-500g-main.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 21,
+      "file": "a_crisp_photorealistic_macro_close_up_shot_of_a_p.png",
+      "pr": "PR-061",
+      "manifest": "SKU-046",
+      "target": "products/soft-kimia-dates-500g-detail.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 32,
+      "file": "a_warm_rustic_still_life_scene_close_up_on_a_woo.png",
+      "pr": "PR-062",
+      "manifest": "SKU-047",
+      "target": "products/soft-kimia-dates-500g-lifestyle.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 19,
+      "file": "a_crisp_high_resolution_overhead_flat_lay_food_ph.png",
+      "pr": "PR-063",
+      "manifest": "SKU-048",
+      "target": "products/soft-kimia-dates-500g-ingredient-flatlay.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 14,
+      "file": "a_crisp_high_detail_natural_light_still_life_sce.png",
+      "pr": "PR-064",
+      "manifest": "SKU-049",
+      "target": "products/soft-kimia-dates-500g-scale-quantity.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 28,
+      "file": "a_warm_high_detail_food_still_life_close_up_a_pi.png",
+      "pr": "PR-065",
+      "manifest": "SKU-050",
+      "target": "products/soft-kimia-dates-500g-editorial.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 2,
+      "file": "a_clean_product_photography_scene_a_beige_cream_s.png",
+      "pr": "PR-066",
+      "manifest": "SKU-051",
+      "target": "products/afghan-green-raisins-250g-main.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 13,
+      "file": "a_crisp_high_detail_macro_style_close_up_food_st.png",
+      "pr": "PR-067",
+      "manifest": "SKU-052",
+      "target": "products/afghan-green-raisins-250g-detail.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 30,
+      "file": "a_warm_natural_still_life_food_scene_a_close_up.png",
+      "pr": "PR-068",
+      "manifest": "SKU-053",
+      "target": "products/afghan-green-raisins-250g-lifestyle.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 15,
+      "file": "a_crisp_high_detail_top_down_flat_lay_close_up_fo.png",
+      "pr": "PR-069",
+      "manifest": "SKU-054",
+      "target": "products/afghan-green-raisins-250g-ingredient-flatlay.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 11,
+      "file": "a_crisp_close_up_well_lit_food_product_still_lif.png",
+      "pr": "PR-070",
+      "manifest": "SKU-055",
+      "target": "products/afghan-green-raisins-250g-scale-quantity.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 26,
+      "file": "a_photorealistic_close_up_still_life_shot_of_a_spi.png",
+      "pr": "PR-071",
+      "manifest": "SKU-056",
+      "target": "products/afghan-green-raisins-250g-editorial.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 4,
+      "file": "a_clean_product_photography_scene_on_a_pale_cream.png",
+      "pr": "PR-072",
+      "manifest": "SKU-057",
+      "target": "products/makhana-4-sut-100g-main.webp",
+      "verify": "matched; 4-sut size grade not verifiable"
+    },
+    {
+      "n": 7,
+      "file": "a_close_up_high_detail_food_still_life_on_a_warm.png",
+      "pr": "PR-073",
+      "manifest": "SKU-058",
+      "target": "products/makhana-4-sut-100g-detail.webp",
+      "verify": "matched"
+    },
+    {
+      "n": 25,
+      "file": "a_photorealistic_close_up_still_life_food_photog.png",
+      "pr": "PR-074",
+      "manifest": "SKU-059",
+      "target": "products/makhana-4-sut-100g-lifestyle.webp",
+      "verify": "matched"
+    }
+  ],
+  "unplaced": [
+    {
+      "n": 1,
+      "file": "a_clean_high_resolution_studio_food_still_life_a.png",
+      "why": "Almonds in a studio bowl. Matches no canonical prompt (PR-028 asks for almonds and cashews together). Kept as an alternate. Used as the almonds category tile."
+    },
+    {
+      "n": 33,
+      "file": "a_warm_softly_lit_tabletop_food_still_life_a_clo.png",
+      "why": "Near-duplicate of #25 (makhana lifestyle). Kept as an alternate. Used on the makhana category tile and the community page."
+    },
+    {
+      "n": 35,
+      "file": "studio_product_photo_on_a_clean_minimal_light_be.png",
+      "why": "Near-duplicate of #4 (makhana pouch). Kept as an alternate."
+    },
+    {
+      "n": 22,
+      "file": "a_high_detail_macro_close_up_product_image_for_al.png",
+      "why": "Unusable: baked-in text (Mevra wordmark, 'Almonds Independence', 'California origin', 'Premium grade') and unverified claim badges ('No Added Preservatives', 'Rich in Vitamin E', 'Handpicked & Graded')."
+    }
+  ],
+  "derived_note": "Page imagery cropped from the same verified originals. These fill site slots that are not PR entries, so no PR is marked complete because of them. Crops only, never enlarged.",
+  "derived": [
+    {
+      "n": 1,
+      "file": "a_clean_high_resolution_studio_food_still_life_a.png",
+      "target": "categories/almonds-thumb.webp",
+      "w": 1000,
+      "h": 1250,
+      "pos": "centre"
+    },
+    {
+      "n": 17,
+      "file": "a_crisp_high_resolution_close_up_macro_food_stil.png",
+      "target": "categories/cashews-thumb.webp",
+      "w": 1000,
+      "h": 1250,
+      "pos": "centre"
+    },
+    {
+      "n": 21,
+      "file": "a_crisp_photorealistic_macro_close_up_shot_of_a_p.png",
+      "target": "categories/dates-thumb.webp",
+      "w": 1000,
+      "h": 1250,
+      "pos": "centre"
+    },
+    {
+      "n": 13,
+      "file": "a_crisp_high_detail_macro_style_close_up_food_st.png",
+      "target": "categories/raisins-thumb.webp",
+      "w": 1000,
+      "h": 1250,
+      "pos": "centre"
+    },
+    {
+      "n": 33,
+      "file": "a_warm_softly_lit_tabletop_food_still_life_a_clo.png",
+      "target": "categories/makhana-thumb.webp",
+      "w": 1000,
+      "h": 1250,
+      "pos": "left"
+    },
+    {
+      "n": 23,
+      "file": "a_high_quality_photorealistic_close_up_still_lif.png",
+      "target": "categories/almonds-hero.webp",
+      "w": 1254,
+      "h": 705,
+      "pos": "bottom"
+    },
+    {
+      "n": 8,
+      "file": "a_close_up_high_resolution_still_life_food_photo.png",
+      "target": "categories/cashews-hero.webp",
+      "w": 1254,
+      "h": 705,
+      "pos": "centre"
+    },
+    {
+      "n": 28,
+      "file": "a_warm_high_detail_food_still_life_close_up_a_pi.png",
+      "target": "categories/dates-hero.webp",
+      "w": 1254,
+      "h": 705,
+      "pos": "bottom"
+    },
+    {
+      "n": 26,
+      "file": "a_photorealistic_close_up_still_life_shot_of_a_spi.png",
+      "target": "categories/raisins-hero.webp",
+      "w": 1254,
+      "h": 705,
+      "pos": "centre"
+    },
+    {
+      "n": 7,
+      "file": "a_close_up_high_detail_food_still_life_on_a_warm.png",
+      "target": "categories/makhana-hero.webp",
+      "w": 1254,
+      "h": 705,
+      "pos": "centre"
+    },
+    {
+      "n": 33,
+      "file": "a_warm_softly_lit_tabletop_food_still_life_a_clo.png",
+      "target": "lifestyle/makhana-and-chai.webp",
+      "w": 1000,
+      "h": 1000,
+      "pos": "left"
+    }
+  ]
+}

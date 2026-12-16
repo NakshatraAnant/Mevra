@@ -372,10 +372,14 @@
   "purpose": "Main product packshot",
   "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/California-Almonds-Independence-23/25-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-042",
+  "source_file": "a_clean_product_photography_scene_a_beige_ivory_m.png",
+  "source_sha256": "a7275e8d48194ada101b4ddbc2186b7dea03d3f295e38c70e58cb94983b0889e",
+  "mapping": "matched"
  },
  {
   "id": "SKU-028",
@@ -384,12 +388,16 @@
   "section": "California Almonds Independence 23/25 500g",
   "subject": "California Almonds Independence 23/25 500g",
   "purpose": "Texture and grade close-up",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/California-Almonds-Independence-23/25-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-043",
+  "source_file": "a_crisp_high_resolution_macro_food_still_life_a.png",
+  "source_sha256": "db62bcad9b4ec1d1f2e7a8a67f65415eaceae1bc3a57218685458b80f7913dce",
+  "mapping": "matched"
  },
  {
   "id": "SKU-029",
@@ -398,12 +406,16 @@
   "section": "California Almonds Independence 23/25 500g",
   "subject": "California Almonds Independence 23/25 500g",
   "purpose": "Serving / consumption lifestyle",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/California-Almonds-Independence-23/25-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-044",
+  "source_file": "a_warm_natural_light_still_life_close_up_scene_a.png",
+  "source_sha256": "87e6ce5969a0efd5369dd7972d35871111e7d33f0a3c17aa09b78942fb863dd0",
+  "mapping": "matched; variety not verifiable"
  },
  {
   "id": "SKU-030",
@@ -414,10 +426,14 @@
   "purpose": "Ingredient composition flat-lay",
   "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/California-Almonds-Independence-23/25-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-045",
+  "source_file": "a_crisp_detailed_top_down_overhead_flatlay_on_a_w.png",
+  "source_sha256": "d15a4e70a3d55d1be2a1f7cadc09eaaf2575173181636ee104c3bbcf045e6ea9",
+  "mapping": "matched; variety not verifiable"
  },
  {
   "id": "SKU-031",
@@ -426,12 +442,16 @@
   "section": "California Almonds Independence 23/25 500g",
   "subject": "California Almonds Independence 23/25 500g",
   "purpose": "Pack quantity / scale presentation",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/California-Almonds-Independence-23/25-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-046",
+  "source_file": "a_crisp_high_detail_warm_natural_light_close_up.png",
+  "source_sha256": "2bf9b39c64cb44ebb658f0835b8f4284f66002a1c8e1f1afc35a38de69e9342e",
+  "mapping": "matched; variety not verifiable"
  },
  {
   "id": "SKU-032",
@@ -440,12 +460,16 @@
   "section": "California Almonds Independence 23/25 500g",
   "subject": "California Almonds Independence 23/25 500g",
   "purpose": "Premium editorial marketing image",
-  "ratio": "3:2",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/California-Almonds-Independence-23/25-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-047",
+  "source_file": "a_high_quality_photorealistic_close_up_still_lif.png",
+  "source_sha256": "54958b2841cbb356f4f5347279af3f0c8dcdc5ecbbb385f636172e8316d08a6f",
+  "mapping": "matched; variety not verifiable"
  },
  {
   "id": "SKU-033",
@@ -482,12 +506,16 @@
   "section": "California Almonds Nonpareil 250g",
   "subject": "California Almonds Nonpareil 250g",
   "purpose": "Serving / consumption lifestyle",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Provisional mapping; needs human check, then founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/California-Almonds-Nonpareil-250g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-050",
+  "source_file": "a_warm_photorealistic_still_life_close_up_scene.png",
+  "source_sha256": "5ba60568801963a6abee2fca59cfc1fd4d194a0b0fd6289c8bc292d71b0d9a73",
+  "mapping": "provisional: second almond candidate, variety unverified"
  },
  {
   "id": "SKU-036",
@@ -498,10 +526,14 @@
   "purpose": "Ingredient composition flat-lay",
   "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Provisional mapping; needs human check, then founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/California-Almonds-Nonpareil-250g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-051",
+  "source_file": "a_crisp_high_resolution_top_down_flat_lay_food.png",
+  "source_sha256": "35d9a1f8bfda6a886c84fdbc61fce4762184aea57e2d1ea8fabbb3a21d6ac9c8",
+  "mapping": "provisional: second almond candidate, variety unverified"
  },
  {
   "id": "SKU-037",
@@ -510,12 +542,16 @@
   "section": "California Almonds Nonpareil 250g",
   "subject": "California Almonds Nonpareil 250g",
   "purpose": "Pack quantity / scale presentation",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Provisional mapping; needs human check, then founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/California-Almonds-Nonpareil-250g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-052",
+  "source_file": "a_high_resolution_well_lit_close_up_still_life_fo.png",
+  "source_sha256": "79ab5bb9bb3c8cc97d88f1693ddb12adc49e136a4ae35119fc4d164dca03ddc5",
+  "mapping": "provisional: second almond candidate, variety unverified"
  },
  {
   "id": "SKU-038",
@@ -524,12 +560,16 @@
   "section": "California Almonds Nonpareil 250g",
   "subject": "California Almonds Nonpareil 250g",
   "purpose": "Premium editorial marketing image",
-  "ratio": "3:2",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Provisional mapping; needs human check, then founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/California-Almonds-Nonpareil-250g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-053",
+  "source_file": "a_close_up_still_life_scene_on_a_warm_pinkish_beig.png",
+  "source_sha256": "6a294c8f13a535b409b5549cd12d71948ebf6803a4651cf8817ba6fed310b4b0",
+  "mapping": "provisional: second almond candidate, variety unverified"
  },
  {
   "id": "SKU-039",
@@ -540,10 +580,14 @@
   "purpose": "Main product packshot",
   "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Cashew-W320-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-054",
+  "source_file": "a_clean_studio_product_photo_a_matte_cream_beige.png",
+  "source_sha256": "5a71b1bfea5c347d91a91ff8d72d7b517313ea4cd4a03455944d81a74431b1e9",
+  "mapping": "matched; grade W320 not verifiable from an image"
  },
  {
   "id": "SKU-040",
@@ -552,12 +596,16 @@
   "section": "Cashew W320 500g",
   "subject": "Cashew W320 500g",
   "purpose": "Texture and grade close-up",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Cashew-W320-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-055",
+  "source_file": "a_crisp_high_resolution_close_up_macro_food_stil.png",
+  "source_sha256": "09da998e3f081fc5420c4b7349dd9e846d4a176912d0e667bd92510bdf12d11d",
+  "mapping": "matched; grade not verifiable"
  },
  {
   "id": "SKU-041",
@@ -566,12 +614,16 @@
   "section": "Cashew W320 500g",
   "subject": "Cashew W320 500g",
   "purpose": "Serving / consumption lifestyle",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Cashew-W320-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-056",
+  "source_file": "a_warm_well_lit_close_up_food_still_life_scene_on.png",
+  "source_sha256": "d5c7179ff4752319d7156c6a29c6a589b17293056b1c78355f3e21f6bea18028",
+  "mapping": "matched"
  },
  {
   "id": "SKU-042",
@@ -582,10 +634,14 @@
   "purpose": "Ingredient composition flat-lay",
   "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Cashew-W320-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-057",
+  "source_file": "a_top_down_overhead_close_up_food_still_life_on_a.png",
+  "source_sha256": "956f9cb658fd8f4db29bb135573fd4a7f4c62126f483a7f916a70480deeced12",
+  "mapping": "matched"
  },
  {
   "id": "SKU-043",
@@ -594,12 +650,16 @@
   "section": "Cashew W320 500g",
   "subject": "Cashew W320 500g",
   "purpose": "Pack quantity / scale presentation",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Cashew-W320-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-058",
+  "source_file": "a_close_warm_natural_light_still_life_food_scene.png",
+  "source_sha256": "5db8d8c9bc2722c42a0742dd15cf3708fcc6b68b0285b3180f358d6da97e3d64",
+  "mapping": "matched"
  },
  {
   "id": "SKU-044",
@@ -608,12 +668,16 @@
   "section": "Cashew W320 500g",
   "subject": "Cashew W320 500g",
   "purpose": "Premium editorial marketing image",
-  "ratio": "3:2",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Cashew-W320-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-059",
+  "source_file": "a_close_up_high_resolution_still_life_food_photo.png",
+  "source_sha256": "41786924a36c73e6ac80fd1ec26541624e0a102a514a5a90b24c0e990cb4e99a",
+  "mapping": "matched"
  },
  {
   "id": "SKU-045",
@@ -624,10 +688,14 @@
   "purpose": "Main product packshot",
   "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Soft-Kimia-Dates-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-060",
+  "source_file": "a_clean_studio_product_photo_on_a_pale_cream_ivory.png",
+  "source_sha256": "78a16fb8fd0d984d69ab97d0affa2f5ebb06cb9a0c7c411d0e19781f89be0653",
+  "mapping": "matched"
  },
  {
   "id": "SKU-046",
@@ -636,12 +704,16 @@
   "section": "Soft Kimia Dates 500g",
   "subject": "Soft Kimia Dates 500g",
   "purpose": "Texture and grade close-up",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Soft-Kimia-Dates-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-061",
+  "source_file": "a_crisp_photorealistic_macro_close_up_shot_of_a_p.png",
+  "source_sha256": "69a6094696279230777415bd16cdf582408b09c7e8ddc3168aed7188acd55029",
+  "mapping": "matched"
  },
  {
   "id": "SKU-047",
@@ -650,12 +722,16 @@
   "section": "Soft Kimia Dates 500g",
   "subject": "Soft Kimia Dates 500g",
   "purpose": "Serving / consumption lifestyle",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Soft-Kimia-Dates-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-062",
+  "source_file": "a_warm_rustic_still_life_scene_close_up_on_a_woo.png",
+  "source_sha256": "d81f485288b29a04461da50c919987de2df20e399169bbe8c7403708d34b471b",
+  "mapping": "matched"
  },
  {
   "id": "SKU-048",
@@ -666,10 +742,14 @@
   "purpose": "Ingredient composition flat-lay",
   "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Soft-Kimia-Dates-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-063",
+  "source_file": "a_crisp_high_resolution_overhead_flat_lay_food_ph.png",
+  "source_sha256": "88e8b32c18ebd5d33c15f2df2163b761e45ff085fb850d760603ee1d23fc8d7c",
+  "mapping": "matched"
  },
  {
   "id": "SKU-049",
@@ -678,12 +758,16 @@
   "section": "Soft Kimia Dates 500g",
   "subject": "Soft Kimia Dates 500g",
   "purpose": "Pack quantity / scale presentation",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Soft-Kimia-Dates-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-064",
+  "source_file": "a_crisp_high_detail_natural_light_still_life_sce.png",
+  "source_sha256": "eacd4150588edcb997a8cefe4a8d4d97124ad926814561396e64d43cb0c5a3c6",
+  "mapping": "matched"
  },
  {
   "id": "SKU-050",
@@ -692,12 +776,16 @@
   "section": "Soft Kimia Dates 500g",
   "subject": "Soft Kimia Dates 500g",
   "purpose": "Premium editorial marketing image",
-  "ratio": "3:2",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Soft-Kimia-Dates-500g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-065",
+  "source_file": "a_warm_high_detail_food_still_life_close_up_a_pi.png",
+  "source_sha256": "80bee4c10dec81d815f4d2f1d6071d0720f1dec7fdb6352f3148e64d3c7484e4",
+  "mapping": "matched"
  },
  {
   "id": "SKU-051",
@@ -708,10 +796,14 @@
   "purpose": "Main product packshot",
   "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Afghan-Green-Raisins-250g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-066",
+  "source_file": "a_clean_product_photography_scene_a_beige_cream_s.png",
+  "source_sha256": "a7f38a310b10da3b744fb2d8ac6cc2a150432142e607747afe8f8ee0b3a352ae",
+  "mapping": "matched"
  },
  {
   "id": "SKU-052",
@@ -720,12 +812,16 @@
   "section": "Afghan Green Raisins 250g",
   "subject": "Afghan Green Raisins 250g",
   "purpose": "Texture and grade close-up",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Afghan-Green-Raisins-250g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-067",
+  "source_file": "a_crisp_high_detail_macro_style_close_up_food_st.png",
+  "source_sha256": "5edd6304b01dca58fb535c66a1ba226334add9ba43145b8201ef8d99e34b05ef",
+  "mapping": "matched"
  },
  {
   "id": "SKU-053",
@@ -734,12 +830,16 @@
   "section": "Afghan Green Raisins 250g",
   "subject": "Afghan Green Raisins 250g",
   "purpose": "Serving / consumption lifestyle",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Afghan-Green-Raisins-250g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-068",
+  "source_file": "a_warm_natural_still_life_food_scene_a_close_up.png",
+  "source_sha256": "990fa2140883146645e390886c5f89c6278dcffde57e99b71bc98b70f22ff7f1",
+  "mapping": "matched"
  },
  {
   "id": "SKU-054",
@@ -750,10 +850,14 @@
   "purpose": "Ingredient composition flat-lay",
   "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Afghan-Green-Raisins-250g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-069",
+  "source_file": "a_crisp_high_detail_top_down_flat_lay_close_up_fo.png",
+  "source_sha256": "07c009a2bad48a16973bc96a9ecb3b9c12138c9bcdf55d3e0108a0a18b529e93",
+  "mapping": "matched"
  },
  {
   "id": "SKU-055",
@@ -762,12 +866,16 @@
   "section": "Afghan Green Raisins 250g",
   "subject": "Afghan Green Raisins 250g",
   "purpose": "Pack quantity / scale presentation",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Afghan-Green-Raisins-250g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-070",
+  "source_file": "a_crisp_close_up_well_lit_food_product_still_lif.png",
+  "source_sha256": "8605953dfe7954be207ca60501a30ed27b3d0bd0beeb8c7a25187c72d8f78403",
+  "mapping": "matched"
  },
  {
   "id": "SKU-056",
@@ -776,12 +884,16 @@
   "section": "Afghan Green Raisins 250g",
   "subject": "Afghan Green Raisins 250g",
   "purpose": "Premium editorial marketing image",
-  "ratio": "3:2",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Afghan-Green-Raisins-250g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-071",
+  "source_file": "a_photorealistic_close_up_still_life_shot_of_a_spi.png",
+  "source_sha256": "d5b773ae302282ad5fc853e3778feb11761c85b6168af2cc2a25f23478002035",
+  "mapping": "matched"
  },
  {
   "id": "SKU-057",
@@ -792,10 +904,14 @@
   "purpose": "Main product packshot",
   "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Makhana-4-Sut-100g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-072",
+  "source_file": "a_clean_product_photography_scene_on_a_pale_cream.png",
+  "source_sha256": "89e56a78903581ee5de034ab4b84b3ecfb251e3afd98023e9e0470e20bedfaf5",
+  "mapping": "matched; 4-sut size grade not verifiable"
  },
  {
   "id": "SKU-058",
@@ -804,12 +920,16 @@
   "section": "Makhana 4-Sut 100g",
   "subject": "Makhana 4-Sut 100g",
   "purpose": "Texture and grade close-up",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Makhana-4-Sut-100g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-073",
+  "source_file": "a_close_up_high_detail_food_still_life_on_a_warm.png",
+  "source_sha256": "9b63309c9a3f720d845aa93745ff7992cb666c7a251e7b64df783942ccaa4bcf",
+  "mapping": "matched"
  },
  {
   "id": "SKU-059",
@@ -818,12 +938,16 @@
   "section": "Makhana 4-Sut 100g",
   "subject": "Makhana 4-Sut 100g",
   "purpose": "Serving / consumption lifestyle",
-  "ratio": "4:5",
+  "ratio": "1:1",
   "device": "Both",
-  "generation": "Planned",
-  "approval": "Not generated",
+  "generation": "Generated (AI photograph, Dec 2026 batch)",
+  "approval": "Pending founder approval",
   "location": "03_PRODUCT_PHOTOGRAPHY/Makhana-4-Sut-100g",
-  "format": "WebP"
+  "format": "WebP",
+  "prompt_id": "PR-074",
+  "source_file": "a_photorealistic_close_up_still_life_food_photog.png",
+  "source_sha256": "cb24ddd30dedad30d767aa8da9ba06bc0ca5da5b1720cc08e32be089f448197d",
+  "mapping": "matched"
  },
  {
   "id": "SKU-060",
