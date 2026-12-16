@@ -21,7 +21,7 @@ export async function placeOrder(cart: string, input: CheckoutInput, customerId:
   const run = () => sql.begin(async t => {
     const [c] = await t`SELECT id, status, coupon_code, use_points, reward_id, delivery_date FROM carts WHERE id = ${cart} FOR UPDATE`;
     const [dupe] = await t<{ token: string; order_no: string; cart_id: string }[]>`SELECT public_token AS token, order_no, cart_id FROM orders WHERE idempotency_key = ${input.key}`;
-    if (dupe && dupe.cart_id === cart) return { token: dupe.token, order_no: dupe.order_no };
+    if (dupe) { if (dupe.cart_id === cart) return { token: dupe.token, order_no: dupe.order_no }; throw new OrderError('dupe', 'This checkout was already submitted. Please refresh the page and try again.'); }
     if (!c || c.status !== 'open') throw new OrderError('cart', 'Your cart has already been ordered or is empty.');
     const s = await loadSettings(t); const lines = await cartLines(t, cart);
     if (!lines.length) throw new OrderError('cart', 'Your cart is empty.');

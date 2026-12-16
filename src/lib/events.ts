@@ -11,7 +11,7 @@ export type Ctx = { visitor: string; session: string; source: string; medium: st
 const BOT = /bot|crawl|spider|slurp|lighthouse|headless|preview|facebookexternalhit/i;
 export async function context(): Promise<Ctx> {
   const c = await cookies(), h = await headers(); const ua = h.get('user-agent') || '';
-  let u: { s?: string; m?: string; c?: string } = {}; try { u = JSON.parse(decodeURIComponent(c.get('mv_utm')?.value || '{}')); } catch {}
+  let u: { s?: string; m?: string; c?: string } = {}; try { const j = JSON.parse(decodeURIComponent(c.get('mv_utm')?.value || '{}')); if (j && typeof j === 'object' && !Array.isArray(j)) u = j; } catch {}
   const clip = (x: unknown, n = 80) => typeof x === 'string' && x ? x.slice(0, n) : null;
   return { visitor: clip(c.get('mv_vid')?.value, 64) || 'unknown', session: clip(c.get('mv_sid')?.value, 64) || 'unknown', source: clip(u.s) || 'direct', medium: clip(u.m) || 'none', campaign: clip(u.c),
     device: /ipad|tablet/i.test(ua) ? 'tablet' : /mobi|android/i.test(ua) ? 'mobile' : 'desktop', path: null,

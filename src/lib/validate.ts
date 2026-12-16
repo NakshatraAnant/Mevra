@@ -2,7 +2,7 @@ import { z } from 'zod';
 export const phone = z.string().trim().transform(s => s.replace(/[\s-]/g, '').replace(/^(\+?91|0)(?=\d{10}$)/, '')).pipe(z.string().regex(/^[6-9]\d{9}$/, 'Enter a valid 10-digit Indian mobile number'));
 export const pin = z.string().trim().regex(/^[1-9]\d{5}$/, 'Enter a valid 6-digit PIN code');
 export const name = z.string().trim().min(2, 'Please enter your name').max(80);
-export const email = z.email('Enter a valid email address').trim().max(120).transform(s => s.toLowerCase());
+export const email = z.string().trim().pipe(z.email('Enter a valid email address').max(120)).transform(s => s.toLowerCase());
 export const optEmail = z.union([z.literal('').transform(() => null), email]).nullish().transform(v => v || null);
 export const text = (max = 300) => z.string().trim().max(max);
 export const optText = (max = 300) => z.string().trim().max(max).nullish().transform(v => v || null);
